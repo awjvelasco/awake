@@ -1,7 +1,7 @@
 url: $JENKINS_URL
 status: up
 code: 403
-responseTime: 260
-lastUpdated: 2026-12-12T12:18:32.248Z
+responseTime: 545
+lastUpdated: 2026-12-13T10:01:44.559Z
 startTime: 2022-02-17T01:53:22.000Z
 generator: Upptime <https://github.com/upptime/upptime>
