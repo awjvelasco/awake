@@ -1,7 +1,7 @@
 url: $SONAR_URL
 status: down
 code: 502
-responseTime: 221
-lastUpdated: 2026-12-23T03:11:56.769Z
+responseTime: 129
+lastUpdated: 2026-12-24T03:04:18.601Z
 startTime: 2022-02-17T01:53:22.000Z
 generator: Upptime <https://github.com/upptime/upptime>
