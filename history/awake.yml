@@ -1,7 +1,7 @@
 url: $AWAKE_URL
-status: down
-code: 522
-responseTime: 19486
-lastUpdated: 2026-12-28T02:44:17.668Z
+status: up
+code: 200
+responseTime: 322
+lastUpdated: 2026-12-28T17:42:31.512Z
 startTime: 2022-02-17T01:53:16.000Z
 generator: Upptime <https://github.com/upptime/upptime>
